@@ -2,7 +2,7 @@ When starting up, the game searches through res/worlds/ for .txt files to parse 
 
 The first line of the file must follow this syntax:
 
-string_worldname		int_worldSizeX	int_worldSizeY				int_flyLocX	int_flyLocY
+`string_worldname		int_worldSizeX	int_worldSizeY				int_flyLocX	int_flyLocY`
 
 From there, each line can contain one command.
 

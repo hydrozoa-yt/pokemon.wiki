@@ -4,7 +4,7 @@ The first line of the file must follow this syntax:
 
 `string_worldname		int_worldSizeX	int_worldSizeY				int_flyLocX	int_flyLocY`
 
-From there, each line can contain one command.
+From there, each line can contain one command. If a line begins with "//", it is not parsed.
 
 Here is a list of the currently implemented commands:
 * fillTerrain

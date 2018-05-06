@@ -1,6 +1,7 @@
 When starting up, the game searches through res/worlds/ for .txt files to parse as worlds. There is 1 world per file. After loading, a World is stored in a HashMap inside the GameScreen.
 
 The first line of the file must follow this syntax:
+
 string_worldname		int_worldSizeX	int_worldSizeY				int_flyLocX	int_flyLocY
 
 From there, each line can contain one command.

@@ -1,4 +1,4 @@
 Welcome to the Hydrozoan Pokemon wiki!
 
 Articles:
-* [How to make your own maps](World-loading-format)
+* [How to use the world loading format](World-loading-format)

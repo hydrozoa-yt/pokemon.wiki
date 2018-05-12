@@ -4,6 +4,7 @@ The LWorldObjects.xml file contains a database of known world objects, and keeps
 
 An object definition, for a small house, could look like this:
 
+```
 <obj name="SMALL_HOUSE">
 		<imageName>small_house</imageName>
 		<size x="5f" y="5f" />
@@ -24,11 +25,22 @@ An object definition, for a small house, could look like this:
 			<tile x="4" y="2" />
 		</tiles>
 </obj>
+```
 
 The `name`-attribute in the root tag is the name of the object, to be referenced in a world file.
-The `imageName`-tag contains the name of the sprite to draw, on the tiles-atlas (res/graphics_packed/tiles/tilepack.atlas)
+
+The `imageName`-tag contains the name of the sprite to draw, on the tiles-atlas (res/graphics_packed/tiles/tilepack.atlas).
+
 The `size`-tag has attributes for how large the object is to be drawn. Notice that these are floats - fractions of tiles are allowed!
+
 The `tiles`-tag contains child tags, each defining a tile which is occupied by the object. These are relative to the objects placement in the world, and as such coord `(0,0)` references the tile the object was placed on. Negative values are allowed here.
+
+
+***
+
 
 Placing this object in a world, would look like this:
 `addObj			4	14	SMALL_HOUSE`
+
+
+***

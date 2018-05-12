@@ -18,18 +18,18 @@ Here is a list of the currently implemented commands:
 * unwalkable
 
 ## fillTerrain
-`fillTerrain	TERRAIN`
+`fillTerrain	LTerrain_name`
 
-Fills up the world with the selected terrain. Valid values for _TERRAIN_ can be found in the enum [com.hydrozoa.pokemon.model.TERRAIN.java](https://github.com/hydrozoa-yt/pokemon/blob/master/src/com/hydrozoa/pokemon/model/TERRAIN.java).
+Fills up the world with the selected terrain. Valid values for `LTerrain_name` can be found in [res/LTerrain.xml](https://github.com/hydrozoa-yt/pokemon/blob/master/res/LTerrain.xml)
 
 ## setTerrain
-`setTerrain	x	y	TERRAIN`
+`setTerrain	x	y	LTerrain_name`
 
 Sets the terrain on a specific tile coord. 
 
 ## addObj
 `addObj		x	y	LWorldObject_name`
 
-Adds a game object to the specified tile coord. For objects that are bigger than 1 x 1, the tile will be the lower left of the object. Valid values for _LWorldObject_name_ can be found in [res/LWorldObjects.xml](https://github.com/hydrozoa-yt/pokemon/blob/master/res/LWorldObjects.xml)
+Adds a game object to the specified tile coord. For objects that are bigger than 1 x 1, the tile will be the lower left of the object. Valid values for `LWorldObject_name` can be found in [res/LWorldObjects.xml](https://github.com/hydrozoa-yt/pokemon/blob/master/res/LWorldObjects.xml)
 
 See the prepackaged worlds for more examples on how to use these commands. Implementation of each command can be found in WorldLoader.java

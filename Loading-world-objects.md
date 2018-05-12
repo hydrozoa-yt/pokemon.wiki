@@ -6,24 +6,24 @@ An object definition, for a small house, could look like this:
 
 ```
 <obj name="SMALL_HOUSE">
-		<imageName>small_house</imageName>
-		<size x="5f" y="5f" />
-		<tiles>
-			<tile x="0" y="0" />
-			<tile x="1" y="0" />
-			<tile x="2" y="0" />
-			<tile x="4" y="0" />
-			<tile x="0" y="1" />
-			<tile x="1" y="1" />
-			<tile x="2" y="1" />
-			<tile x="3" y="1" />
-			<tile x="4" y="1" />
-			<tile x="0" y="2" />
-			<tile x="1" y="2" />
-			<tile x="2" y="2" />
-			<tile x="3" y="2" />
-			<tile x="4" y="2" />
-		</tiles>
+	<imageName>small_house</imageName>
+	<size x="5f" y="5f" />
+	<tiles>
+		<tile x="0" y="0" />
+		<tile x="1" y="0" />
+		<tile x="2" y="0" />
+		<tile x="4" y="0" />
+		<tile x="0" y="1" />
+		<tile x="1" y="1" />
+		<tile x="2" y="1" />
+		<tile x="3" y="1" />
+		<tile x="4" y="1" />
+		<tile x="0" y="2" />
+		<tile x="1" y="2" />
+		<tile x="2" y="2" />
+		<tile x="3" y="2" />
+		<tile x="4" y="2" />
+	</tiles>
 </obj>
 ```
 
